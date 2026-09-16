@@ -1,242 +1,549 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Den Boleacov | 3D Environment Artist | 3D Printing & Reverse Engineering | Moldova</title>
-    <meta name="description" content="Den Boleacov: 3D Environment Artist & Game Art specialist. Custom automotive body kits, reverse engineering & 3D printing. Co-founder of a studio in Moldova.">
-    
-    <link rel="canonical" href="https://painofyaks.github.io/">
-    
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Den Boleacov | 3D Environment Artist | 3D Printing & Reverse Engineering | Moldova</title>
+  <meta name="description" content="Den Boleacov: 3D Environment Artist & Game Art specialist. Custom automotive body kits, reverse engineering & 3D printing. Co-founder of a studio in Moldova.">
+  
+  <link rel="canonical" href="https://painofyaks.github.io/">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-    <!-- Open Graph (Превью для мессенджеров) -->
-    <meta property="og:title" content="Den Boleacov | 3D Environment Artist">
-    <meta property="og:description" content="3D Environment Artist, Reverse Engineering & 3D Printing. No corporate fluff, just clean meshes.">
-    <meta property="og:image" content="https://painofyaks.github.io/preview.jpg">
-    <meta property="og:url" content="https://painofyaks.github.io/">
-    <meta property="og:type" content="profile">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Den Boleacov | 3D Environment Artist">
+  <meta property="og:description" content="3D Environment Artist, Reverse Engineering & 3D Printing. No corporate fluff, just clean meshes.">
+  <meta property="og:image" content="https://painofyaks.github.io/preview.jpg">
+  <meta property="og:url" content="https://painofyaks.github.io/">
+  <meta property="og:type" content="profile">
 
-    <!-- Twitter Card (Большое превью в X/Twitter) -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@den_boleacov">
-    <meta name="twitter:title" content="Den Boleacov | 3D Environment Artist">
-    <meta name="twitter:description" content="3D Environment Artist, Reverse Engineering & 3D Printing">
-    <meta name="twitter:image" content="https://painofyaks.github.io/preview.jpg">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@den_boleacov">
+  <meta name="twitter:title" content="Den Boleacov | 3D Environment Artist">
+  <meta name="twitter:description" content="3D Environment Artist, Reverse Engineering & 3D Printing">
+  <meta name="twitter:image" content="https://painofyaks.github.io/preview.jpg">
 
-    <!-- Полная невидимая анкета для роботов Google (Schema.org) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Den Boleacov",
-      "jobTitle": "3D Environment Artist",
-      "url": "https://painofyaks.github.io/",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "Moldova"
-      },
-      "knowsAbout": [
-        "3D Environment Art",
-        "Game Assets production",
-        "Blender",
-        "Unreal Engine",
-        "3D Printing",
-        "Hard Surface Reverse Engineering",
-        "PBR Texturing Pipeline",
-        "Photogrammetry workflows"
-      ],
-      "sameAs": [
-        "https://x.com/den_boleacov",
-        "https://www.artstation.com/pain_of_yaks",
-        "https://www.linkedin.com/in/den-boleacov-19a034175",
-        "https://www.behance.net/denbun",
-        "https://sketchfab.com/pain_of_yaks",
-        "https://www.instagram.com/pain_of_yaks"
-      ]
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Den Boleacov",
+    "jobTitle": "3D Environment Artist",
+    "url": "https://painofyaks.github.io/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "Moldova"
+    },
+    "knowsAbout": [
+      "3D Environment Art",
+      "Game Assets production",
+      "Blender",
+      "Unreal Engine",
+      "3D Printing",
+      "Hard Surface Reverse Engineering",
+      "PBR Texturing Pipeline",
+      "Photogrammetry workflows"
+    ],
+    "sameAs": [
+      "https://x.com/den_boleacov",
+      "https://www.artstation.com/pain_of_yaks",
+      "https://www.linkedin.com/in/den-boleacov-19a034175",
+      "https://www.behance.net/denbun",
+      "https://sketchfab.com/pain_of_yaks",
+      "https://www.instagram.com/pain_of_yaks"
+    ]
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
     }
-    </script>
 
-    <style>
-        html, body {
-            min-height: 100vh;
-            margin: 0;
-            padding: 0;
-            background: #000;
-            overflow-y: auto; 
-        }
+    html, body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      background: #000;
+      overflow-y: auto;
+    }
 
-        body { 
-            font-family: 'Courier New', monospace; 
-            color: #00FF00; 
-            --c: #00FF00;
-            display: flex;
-            align-items: center; 
-            justify-content: center;
-            box-sizing: border-box;
-            padding: 15px; 
-        }
-        
-        .container {
-            width: 100%;
-            max-width: 600px;
-            text-align: left;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
+    body { 
+      font-family: 'Courier New', monospace; 
+      font-weight: 700;
+      color: #00FF00; 
+      --c: #00FF00;
+      display: flex;
+      align-items: center; 
+      justify-content: center;
+      padding: 15px; 
+      -webkit-font-smoothing: none;
+      -moz-osx-font-smoothing: unset;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
 
-        header { width:100%; display: flex; justify-content: space-between; align-items: center; }
-        .brand { font-weight:bold; }
-        #clock { font-weight:bold; font-size:20px; letter-spacing:1px; }
-        hr { border:0; border-top:1px solid; margin:12px 0; color:inherit; }
+    /* ===== LOADER OVERLAY ===== */
+    #loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+      transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+    }
 
-        .section { border: 1px solid; padding: 12px; margin-bottom: 15px; }
-        .section p { margin: 10px 0; line-height: 1.4; }
-        .section h2 { font-size: inherit; font-weight: inherit; margin: 10px 0; padding: 0; display: inline-block; }
-        
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            border: 0;
-        }
+    #loader.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
 
-        .grid-links {
-            display: grid;
-            grid-template-columns: 1fr 1fr; 
-            gap: 8px;
-            margin-top: 10px;
-        }
+    .loader-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      max-width: 320px;
+      gap: 120px;
+      padding: 0 20px;
+    }
 
-        .btn-act { 
-            display: block; 
-            text-align: center; 
-            color: inherit; 
-            text-decoration: none; 
-            border: 1px solid; 
-            padding: 8px 5px; 
-            font-weight: bold; 
-            cursor: pointer; 
-            background: transparent; 
-            font-family: inherit; 
-            font-size: 3.2vw; 
-            box-sizing: border-box; 
-            letter-spacing: 0.5px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            transition: background 0.15s ease, color 0.15s ease;
-        }
+    /* CUBE */
+    .scene {
+      width: 200px;
+      height: 200px;
+      perspective: 800px;
+      animation: spawnCube 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      transform-origin: center center;
+    }
 
-        @media (min-width: 450px) {
-            .btn-act { font-size: 14px; padding: 10px 5px; }
-            hr { margin: 15px 0; }
-            .section { padding: 15px; margin-bottom: 20px; }
-            .grid-links { gap: 10px; margin-top: 15px; }
-        }
+    @keyframes spawnCube {
+      0% {
+        transform: scale(0.01);
+        opacity: 0;
+      }
+      20% {
+        opacity: 1;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
 
-        @media (max-width: 449px) and (max-height: 740px) {
-            hr { margin: 8px 0; }
-            .section { padding: 8px 10px; margin-bottom: 10px; }
-            .section p, .section h2 { margin: 5px 0 !important; font-size: 13px; }
-            h1 { font-size: 20px; margin-bottom: 5px; }
-            .grid-links { gap: 6px; margin-top: 8px; }
-            .btn-act { padding: 6px 3px; }
-            .btn-main { padding: 10px !important; font-size: 14px !important; }
-        }
+    .cube-pivot {
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transform: rotateX(-25deg);
+    }
 
-        @media (hover: hover) {
-            .btn-act:hover { background: rgba(0, 255, 0, 0.15); }
-        }
-        .btn-act:active { background: var(--c); color: #000; }
-        
-        .btn-main {
-            padding: 14px;
-            font-size: 16px;
-            letter-spacing: 1px;
-            grid-column: span 2; 
-            margin-top: 2px;
-        }
+    .cube {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: rotateCube 1.6s linear infinite;
+    }
 
-        #c { 
-            display: inline-block; 
-            width: 10px; 
-            height: 15px; 
-            background: currentColor; 
-            vertical-align: middle; 
-            margin-left: 4px;
-            animation: blink 1s step-start infinite;
-        }
-        @keyframes blink {
-            50% { opacity: 0; }
-        }
-        
-        h1 { font-size: 24px; margin: 0 0 10px 0; font-weight: bold; }
-        .sub-title { font-size: 14px; font-weight: bold; margin-bottom: 5px; }
-    </style>
+    .face {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      backface-visibility: visible;
+      transform-style: preserve-3d;
+    }
+
+    .face svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      shape-rendering: crispEdges;
+    }
+
+    .front  { transform: translateZ(100.1px); }
+    .back   { transform: rotateY(180deg) translateZ(100.2px); }
+    .right  { transform: rotateY(90deg) translateZ(100.3px); }
+    .left   { transform: rotateY(-90deg) translateZ(100.4px); }
+    .top    { transform: rotateX(90deg) translateZ(100.5px); }
+    .bottom { transform: rotateX(-90deg) translateZ(100.6px); }
+
+    @keyframes rotateCube {
+      0%   { transform: rotateY(45deg); }
+      100% { transform: rotateY(-45deg); }
+    }
+
+    /* LOADER UI */
+    .loader-wrapper {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .loader-status {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      font-size: 16px;
+      line-height: 1;
+    }
+
+    .progress-bar-border {
+      width: 100%;
+      height: 20px;
+      padding: 2px;
+      border: 2px solid #00FF00;
+    }
+
+    .progress-bar-fill {
+      display: block;
+      width: 0%;
+      height: 100%;
+      background: #00FF00;
+      transition: width 0.05s linear;
+    }
+
+    .status-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+      font-size: 14px;
+      line-height: 1.35;
+      height: 78px;
+      overflow: hidden;
+    }
+
+    .status-line {
+      height: 19px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .status-line:not(:empty)::before {
+      content: "> ";
+      opacity: 0.7;
+    }
+
+    /* LOADER MOBILE */
+    @media (max-width: 480px) {
+      .loader-container { gap: 70px; }
+      .scene { width: 160px; height: 160px; }
+      .face { width: 160px; height: 160px; }
+      .front  { transform: translateZ(80.1px); }
+      .back   { transform: rotateY(180deg) translateZ(80.2px); }
+      .right  { transform: rotateY(90deg) translateZ(80.3px); }
+      .left   { transform: rotateY(-90deg) translateZ(80.4px); }
+      .top    { transform: rotateX(90deg) translateZ(80.5px); }
+      .bottom { transform: rotateX(-90deg) translateZ(80.6px); }
+      .loader-status { font-size: 15px; }
+      .status-lines { font-size: 13px; gap: 8px; height: 68px; }
+      .status-line { height: 17px; }
+    }
+
+    /* ===== MAIN CONTENT STYLES ===== */
+    .container {
+      width: 100%;
+      max-width: 600px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    header { width:100%; display: flex; justify-content: space-between; align-items: center; }
+    .brand { font-weight:bold; }
+    #clock { font-weight:bold; font-size:20px; letter-spacing:1px; }
+    hr { border:0; border-top:1px solid; margin:12px 0; color:inherit; }
+
+    .section { border: 1px solid; padding: 12px; margin-bottom: 15px; }
+    .section p { margin: 10px 0; line-height: 1.4; }
+    .section h2 { font-size: inherit; font-weight: inherit; margin: 10px 0; padding: 0; display: inline-block; }
+    
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    .grid-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr; 
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .btn-act { 
+      display: block; 
+      text-align: center; 
+      color: inherit; 
+      text-decoration: none; 
+      border: 1px solid; 
+      padding: 10px 5px; 
+      font-weight: bold; 
+      cursor: pointer; 
+      background: transparent; 
+      font-family: inherit; 
+      font-size: 14px; 
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    @media (min-width: 450px) {
+      .btn-act { font-size: 14px; padding: 10px 5px; }
+      hr { margin: 15px 0; }
+      .section { padding: 15px; margin-bottom: 20px; }
+      .grid-links { gap: 10px; margin-top: 15px; }
+    }
+
+    @media (max-width: 449px) and (max-height: 740px) {
+      hr { margin: 8px 0; }
+      .section { padding: 8px 10px; margin-bottom: 10px; }
+      .section p, .section h2 { margin: 5px 0 !important; font-size: 13px; }
+      h1 { font-size: 20px; margin-bottom: 5px; }
+      .grid-links { gap: 6px; margin-top: 8px; }
+      .btn-act { padding: 8px 3px; font-size: 12px; }
+      .btn-main { padding: 10px !important; font-size: 13px !important; }
+    }
+
+    @media (hover: hover) {
+      .btn-act:hover { background: rgba(0, 255, 0, 0.15); }
+    }
+    .btn-act:active { background: var(--c); color: #000; }
+    
+    .btn-main {
+      padding: 12px;
+      font-size: 14px;
+      letter-spacing: 1px;
+      grid-column: span 2; 
+      margin-top: 2px;
+    }
+
+    #c { 
+      display: inline-block; 
+      width: 10px; 
+      height: 15px; 
+      background: currentColor; 
+      vertical-align: middle; 
+      margin-left: 4px;
+      animation: blink 1s step-start infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+    
+    h1 { font-size: 24px; margin: 0 0 10px 0; font-weight: bold; }
+    .sub-title { font-size: 14px; font-weight: bold; margin-bottom: 5px; }
+  </style>
 </head>
-
 <body>
-<div class="container">
+
+  <!-- LOADER LAYER -->
+  <div id="loader">
+    <div class="loader-container">
+      <div class="scene">
+        <div class="cube-pivot">
+          <div class="cube">
+            <div class="face front"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="2" y="2" width="196" height="196" stroke="#00FF00" stroke-width="4" fill="none"/></svg></div>
+            <div class="face back"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="2" y="2" width="196" height="196" stroke="#00FF00" stroke-width="4" fill="none"/></svg></div>
+            <div class="face right"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="2" y="2" width="196" height="196" stroke="#00FF00" stroke-width="4" fill="none"/></svg></div>
+            <div class="face left"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="2" y="2" width="196" height="196" stroke="#00FF00" stroke-width="4" fill="none"/></svg></div>
+            <div class="face top"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="2" y="2" width="196" height="196" stroke="#00FF00" stroke-width="4" fill="none"/></svg></div>
+            <div class="face bottom"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="2" y="2" width="196" height="196" stroke="#00FF00" stroke-width="4" fill="none"/></svg></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="loader-wrapper">
+        <div class="loader-status">
+          <span>LOADING...</span>
+          <span id="percent">0%</span>
+        </div>
+        <div class="progress-bar-border">
+          <div class="progress-bar-fill" id="progress"></div>
+        </div>
+        <div class="status-lines">
+          <div class="status-line" id="line1"></div>
+          <div class="status-line" id="line2"></div>
+          <div class="status-line" id="line3"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN PAGE CONTENT -->
+  <div class="container">
     <header>
-        <div class="brand">pain_of_yaks</div>
-        <div id="clock">--:--</div>
+      <div class="brand" translate="no">pain_of_yaks</div>
+      <div id="clock" translate="no">--:--</div>
     </header>
     
     <hr>
     
     <main>
-        <h1>Den Boleacov<span id="c" aria-hidden="true"></span></h1>
-        
-        <!-- Секция статуса -->
-        <section class="section">
-            <h2 class="sr-only">System Operational Status</h2>
-            <p>> OPT_STATUS: ACTIVE</p>
-            <p>> ROLE: 3D Environment Artist & Game Art specialist</p>
-            <p>> LOC: Moldova</p>
-        </section>
+      <h1 translate="no">Den Boleacov<span id="c" aria-hidden="true"></span></h1>
+      
+      <section class="section" translate="no">
+        <h2 class="sr-only">System Operational Status</h2>
+        <p>&gt; OPT_STATUS: ACTIVE</p>
+        <p>&gt; ROLE: 3D Environment Artist &amp; Game Art specialist</p>
+        <p>&gt; LOC: Moldova</p>
+      </section>
 
-        <!-- Секция "О себе" -->
-        <section class="section">
-            <h2>ABOUT_ACCOUNT:</h2>
-            <p>3D Artist & co-founder of a 3D printing studio in Moldova. Edited maps for MSFS2020, now designing game assets, doing reverse engineering, and fabricating custom body kits. No corporate fluff, just clean meshes and working hardware.</p>
-        </section>
+      <section class="section">
+        <h2>ABOUT_ACCOUNT:</h2>
+        <p>3D Artist &amp; co-founder of a 3D printing studio in Moldova. Edited maps for MSFS2020, now designing game assets, doing reverse engineering, and fabricating custom body kits. No corporate fluff, just clean meshes and working hardware.</p>
+      </section>
     </main>
 
     <hr>
 
     <nav aria-label="External modules">
-        <div class="sub-title">AVAILABLE_EXTERNAL_MODULES:</div>
-        <div class="grid-links">
-            <a href="https://www.artstation.com/pain_of_yaks" target="_blank" rel="noopener" class="btn-act"> ARTSTATION</a>
-            <a href="https://www.linkedin.com/in/den-boleacov-19a034175" target="_blank" rel="noopener" class="btn-act"> LINKEDIN</a>
-            <a href="https://www.behance.net/denbun" target="_blank" rel="noopener" class="btn-act"> BEHANCE</a>
-            <a href="https://sketchfab.com/pain_of_yaks" target="_blank" rel="noopener" class="btn-act"> SKETCHFAB</a>
-            <a href="https://www.instagram.com/pain_of_yaks" target="_blank" rel="noopener" class="btn-act"> INSTAGRAM</a>
-            <a href="https://x.com/den_boleacov" target="_blank" rel="noopener" class="btn-act"> TWITTER / X</a>
-            
-            <a href="https://linktr.ee/pain_of_yaks" target="_blank" rel="noopener" class="btn-act btn-main">EXECUTE: ALL_LINKS (LINKTREE) ></a>
-        </div>
+      <div class="sub-title">AVAILABLE_EXTERNAL_MODULES:</div>
+      <div class="grid-links" translate="no">
+        <a href="https://www.artstation.com/pain_of_yaks" target="_blank" rel="noopener" class="btn-act"> ARTSTATION</a>
+        <a href="https://www.linkedin.com/in/den-boleacov-19a034175" target="_blank" rel="noopener" class="btn-act"> LINKEDIN</a>
+        <a href="https://www.behance.net/denbun" target="_blank" rel="noopener" class="btn-act"> BEHANCE</a>
+        <a href="https://sketchfab.com/pain_of_yaks" target="_blank" rel="noopener" class="btn-act"> SKETCHFAB</a>
+        <a href="https://www.instagram.com/pain_of_yaks" target="_blank" rel="noopener" class="btn-act"> INSTAGRAM</a>
+        <a href="https://x.com/den_boleacov" target="_blank" rel="noopener" class="btn-act"> TWITTER / X</a>
+        
+        <a href="https://linktr.ee/pain_of_yaks" target="_blank" rel="noopener" class="btn-act btn-main">EXECUTE: ALL_LINKS (LINKTREE) &gt;</a>
+      </div>
     </nav>
-</div>
+  </div>
 
-<script>
-function updateTime() {
-    var d = new Date();
-    var h = ("0" + d.getHours()).slice(-2);
-    var m = ("0" + d.getMinutes()).slice(-2);
-    var clockEl = document.getElementById("clock");
-    if(clockEl) clockEl.innerHTML = h + ":" + m;
-}
+  <script>
+    // Часы
+    function updateTime() {
+      var d = new Date();
+      var h = ("0" + d.getHours()).slice(-2);
+      var m = ("0" + d.getMinutes()).slice(-2);
+      var clockEl = document.getElementById("clock");
+      if(clockEl) clockEl.innerHTML = h + ":" + m;
+    }
+    setInterval(updateTime, 1000); 
+    updateTime();
 
-setInterval(updateTime, 1000); 
-updateTime();
-</script>
+    // Логика лоадера
+    (function () {
+      const DURATION = 1600;
+      const TYPE_SPEED = 28;
+
+      let loaderEl   = document.getElementById('loader');
+      let progressEl = document.getElementById('progress');
+      let percentEl  = document.getElementById('percent');
+      let line1      = document.getElementById('line1');
+      let line2      = document.getElementById('line2');
+      let line3      = document.getElementById('line3');
+
+      let texts = [
+        "INITIALIZING MODULES...",
+        "LOADING MESH DATA...",
+        "SYSTEM READY"
+      ];
+
+      let activeTimeouts = [];
+
+      function typeText(element, text) {
+        element.textContent = "";
+        let i = 0;
+
+        function type() {
+          if (i < text.length) {
+            element.textContent += text[i];
+            i++;
+            activeTimeouts.push(setTimeout(type, TYPE_SPEED));
+          }
+        }
+        type();
+      }
+
+      let start = null;
+      let line1Started = false;
+      let line2Started = false;
+      let line3Started = false;
+      let lastShownPercent = -1;
+
+      function animate(timestamp) {
+        if (!start) start = timestamp;
+        const elapsed = timestamp - start;
+        const progress = Math.min(elapsed / DURATION, 1);
+
+        // Плавное заполнение полосы
+        const actualPercent = Math.floor(progress * 100);
+        if (progressEl) progressEl.style.width = actualPercent + '%';
+
+        // Отображение процентов десятками (0%, 10%, 20%... 100%)
+        const stepPercent = Math.floor(actualPercent / 10) * 10;
+        if (stepPercent !== lastShownPercent && percentEl) {
+          percentEl.textContent = stepPercent + '%';
+          lastShownPercent = stepPercent;
+        }
+
+        if (progress >= 0 && !line1Started && line1) {
+          line1Started = true;
+          typeText(line1, texts[0]);
+        }
+        if (progress >= 0.50 && !line2Started && line2) {
+          line2Started = true;
+          typeText(line2, texts[1]);
+        }
+        if (progress >= 0.90 && !line3Started && line3) {
+          line3Started = true;
+          typeText(line3, texts[2]);
+        }
+
+        if (progress < 1) {
+          requestAnimationFrame(animate);
+        } else {
+          // Выжидаем завершения полного цикла перед плавным растворением
+          setTimeout(() => {
+            if (loaderEl) loaderEl.classList.add('hidden');
+
+            // 0.6s (исчезновение loader) + 1.0s (задержка по требованию) = 1600ms
+            setTimeout(() => {
+              // 1. Остановка CSS-анимаций куба
+              const cubeEl = document.querySelector('.cube');
+              const sceneEl = document.querySelector('.scene');
+              if (cubeEl) cubeEl.style.animation = 'none';
+              if (sceneEl) sceneEl.style.animation = 'none';
+
+              // 2. Очистка оставшихся таймеров вывода текста
+              activeTimeouts.forEach(clearTimeout);
+              activeTimeouts = [];
+
+              // 3. Обнуление и очистка ссылок на DOM и переменные
+              loaderEl = null;
+              progressEl = null;
+              percentEl = null;
+              line1 = null;
+              line2 = null;
+              line3 = null;
+              texts = null;
+            }, 1600);
+          }, 400);
+        }
+      }
+
+      requestAnimationFrame(animate);
+    })();
+  </script>
 </body>
 </html>
